@@ -19,7 +19,7 @@ jobs:
       - name: Unzip source
         run: |
           mkdir -p src
-          unzip -q private_number_source.zip -d src
+          unzip -q "$(ls -1 *.zip | head -1)" -d src
 
       - uses: subosito/flutter-action@v2
         with:

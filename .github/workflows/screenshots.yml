@@ -4,6 +4,7 @@ on:
   push:
     paths:
       - '.github/workflows/screenshots.yml'
+      - 'private_number_source.zip'
   workflow_dispatch:
 
 permissions:
